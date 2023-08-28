@@ -1,20 +1,20 @@
 # Регистрация пользователя
 ## /api/signup/
 POST запрос:
-``
+`
 {
     `"email":"user@ya.ru",`
     `"password":"afdhfdh"`
 }
-``
+`
 Ответ:
-``
+`
 {
     "email":"user@ya.ru",
     "password":"afdhfdh"
 }
 status = 201
-``
+`
 ## Далее переходим по ссылке подтверждения в ТГ, чат backend
 
 # Авторизация пользователя
