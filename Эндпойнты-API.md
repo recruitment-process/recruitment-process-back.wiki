@@ -3,8 +3,8 @@
 POST запрос:
 `
 {
-    `"email":"user@ya.ru",`
-    `"password":"afdhfdh"`
+    "email":"user@ya.ru",
+    "password":"afdhfdh"
 }
 `
 Ответ:
