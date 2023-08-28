@@ -1,39 +1,39 @@
 # Регистрация пользователя
 ## /api/signup/
 POST запрос:
-'''
+``
 {
-    "email":"user@ya.ru",
-    "password":"afdhfdh"
+    `"email":"user@ya.ru",`
+    `"password":"afdhfdh"`
 }
-'''
+``
 Ответ:
-'''
+``
 {
     "email":"user@ya.ru",
     "password":"afdhfdh"
 }
 status = 201
-'''
+``
 ## Далее переходим по ссылке подтверждения в ТГ, чат backend
 
 # Авторизация пользователя
 ## /api/login/
 POST запрос:
-'''
+``
 {
     "email":"user@ya.ru",
     "password":"afdhfdh"
 }
-'''
+``
 Ответ:
-'''
+``
 {
     "Success": "Login successfully",
     "data": data
 }
 status = 200
-'''
+``
 # Вакансии
 ## /api/vacancies/<int:pk>/
 Методы: **ВСЕ**
@@ -43,7 +43,7 @@ GET /api/vacancies/
 GET/PUT/PATCH/DELETE /api/vacancies/5/
 ### Создание вакансии:
 POST /api/vacancies/
-'''
+``
 {
     "vacancy_title": "agaasg",
     "company": "ЫЫЫ",
@@ -79,9 +79,9 @@ POST /api/vacancies/
     "deadline": "2023-08-31",
     "pub_date": "2023-08-28"
 }
-'''
+``
 Ответ:
-'''
+``
 {
     "vacancy_title": "agaasg",
     "company": null,
@@ -106,7 +106,7 @@ POST /api/vacancies/
     "author": "user33@ya.ru",
     "deadline": "2023-08-31"
 }
-'''
+``
 status: 201
 # Резюме
 ## /api/resumes/<int:pk>/
@@ -117,7 +117,7 @@ GET /api/resumes/
 GET/PUT/PATCH/DELETE /api/resumes/5/
 ### Создание резюме:
 POST /api/resumes/
-'''
+``
 {
     "applicant": 2,
     "job_title": "Python разработчик",
@@ -139,4 +139,4 @@ POST /api/resumes/
     "citizenship": "РФ",
     "interview_status": "PS"
 }
-'''
+``
