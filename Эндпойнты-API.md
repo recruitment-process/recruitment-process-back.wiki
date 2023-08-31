@@ -50,135 +50,218 @@ status = 200
 Методы: **ВСЕ**
 ### Все вакансии:
 GET /api/vacancies/
+
+'
+[
+
+    {
+
+        "vacancy_title": "Сметчик",
+
+        "company": "Jenkins",
+
+        "required_experience": "1",
+
+        "employment_type": [
+
+            "Полная",
+
+            "Стажировка"
+
+        ],
+
+        "schedule_work": [
+
+            "Офис"
+
+        ],
+
+        "salary_range": {
+
+            "min": 60000,
+
+            "max": 70000
+
+        },
+
+        "city": "Москва",
+
+        "technology_stack": "Внимательность",
+
+        "deadline": "2023-12-28"
+
+    },
+
+    {
+
+        "vacancy_title": "Фронтенд",
+
+        "company": "Студия 42",
+
+        "required_experience": "3",
+
+        "employment_type": [
+
+            "Проектная",
+
+            "Стажировка"
+
+        ],
+
+        "schedule_work": [
+
+            "Офис"
+
+        ],
+
+        "salary_range": {
+
+            "min": 70000,
+
+            "max": 80000
+
+        },
+
+        "city": "Москва",
+
+        "technology_stack": "Энергичность",
+
+        "deadline": "2023-11-10"
+
+    }
+
+]
+
+'
+
 ### Вакансия по id:
 GET/PUT/PATCH/DELETE /api/vacancies/5/
+
+'
+{
+
+    "vacancy_title": "Сметчик",
+
+    "company": {
+
+        "company_title": "Jenkins",
+
+        "website": "http://jenscompany.ru"
+
+    },
+
+    "author": "mo@mail.ru",
+
+    "required_experience": "1",
+
+    "employment_type": [
+
+        "PO",
+
+        "ST"
+
+    ],
+
+    "schedule_work": [
+
+        "P"
+
+    ],
+
+    "salary": [
+
+        60000,
+
+        70000
+
+    ],
+
+    "city": "Москва",
+
+    "education": [
+
+        "VS"
+
+    ],
+
+    "pub_date": "2023-08-29",
+
+    "job_conditions": "Страховка",
+
+    "job_responsibilities": "Составление смет",
+
+    "technology_stack": "Внимательность",
+
+    "vacancy_status": "A",
+
+    "deadline": "2023-12-28"
+
+}
+'
+
 ### Создание вакансии:
 POST /api/vacancies/
 
 `
 {
 
-    "vacancy_title": "agaasg",
+    "vacancy_title": "Дизайнер",
 
-    "company": "ЫЫЫ",
+    "company": {
 
-    "required_experience": "4",
+        "company_title": "Студия 42",
 
-    "employment_type": [           Любое кол-во, мин 1
+        "website": "http://42studio.ru"
 
-        "Полная",
+    },
 
-        "Частичная",
+    "author": "r2i@mail.ru",
 
-        "Проектная",
-
-        "Стажировка",
-
-        "Волонтерство",
-
-    ],
-
-    "schedule_work": [           Любое кол-во, мин 1
-
-        "Полная",
-
-        "Частичная",
-
-        "Проектная",
-
-        "Стажировка",
-
-        "Волонтерство",
-
-    ],
-
-    "salary_range": null,
-
-    "about_company": "jjkk",
-
-    "city": "sh",
-
-    "address": "ey",
-
-    "pub_date": "2023-08-28",
-
-    "job_conditions": "444",
-
-    "job_responsibilities": "lu",
-
-    "technology_stack": "re",
-
-    "vacancy_status": [            Одно из 3х
-
-        "draftVacancies",
-
-        "activeVacancies",
-
-        "completedVacancies",
-
-    ],
-
-    "author": "[user33@ya.ru](mailto:user33@ya.ru)",
-
-    "deadline": "2023-08-31",
-
-    "pub_date": "2023-08-28"
-
-}
-`
-
-Ответ:
-
-`
-{
-
-    "vacancy_title": "agaasg",
-
-    "company": null,
-
-    "required_experience": "4",
+    "required_experience": "3",
 
     "employment_type": [
 
-        "Полная"
+        "PR",
+
+        "ST"
 
     ],
 
     "schedule_work": [
 
-        "Полный день"
+        "P"
 
     ],
 
-    "salary_range": null,
+    "salary": [
 
-    "about_company": null,
+        70000,
 
-    "city": "Mos",
-
-    "address": null,
-
-    "pub_date": "2023-08-28",
-
-    "job_conditions": null,
-
-    "job_responsibilities": null,
-
-    "technology_stack": "adg",
-
-    "vacancy_status": [
-
-        "draftVacancies"
+        80000
 
     ],
 
-    "author": "user33@ya.ru",
+    "city": "Москва",
 
-    "deadline": "2023-08-31"
+    "education": "SR",
+
+    "pub_date": "2023-08-29",
+
+    "job_conditions": "ДМС",
+
+    "job_responsibilities": "Отрисовка макетов",
+
+    "technology_stack": "Энергичность",
+
+    "vacancy_status": "A",
+
+    "deadline": "2023-11-10"
 
 }
+
 `
-status: 201
+
+
 # Резюме
 ## /api/resumes/<int:pk>/
 Методы: **ВСЕ**
@@ -232,3 +315,181 @@ POST /api/resumes/
 
 }
 `
+
+# Кандидат
+
+GET
+## http://127.0.0.1:8000/api/candidates/
+'
+
+[
+    {
+        "first_name": "Андрей",
+        "last_name": "Попов",
+        "patronymic": "Иванов",
+        "cur_position": "Дизайнер",
+        "work_experiences": "2",
+        "last_job": "Рога и копыта",
+        "interview_status": "PS"
+    },
+    {
+        "first_name": "Аркадий",
+        "last_name": "Резвов",
+        "patronymic": "Алексеевич",
+        "cur_position": "Дизайнер",
+        "work_experiences": "3",
+        "last_job": "Инвестстрой",
+        "interview_status": "IHD"
+    }
+]
+'
+
+GET
+
+## http://127.0.0.1:8000/api/candidates/1/
+
+'
+
+{
+
+    "id": 1,
+
+    "first_name": "Андрей",
+
+    "last_name": "Попов",
+
+    "patronymic": "Иванов",
+
+    "bday": "1989-01-20",
+
+    "age": 34,
+
+    "city": "Реутов",
+
+    "last_job": "Рога и копыта",
+
+    "cur_position": "Дизайнер",
+
+    "salary_expectations": {
+
+        "min": 70000,
+
+        "max": 110000
+
+    },
+
+    "vacancy": 1,
+
+    "phone_number": "+79818245111",
+
+    "email": "sdgfdss@mail.ru",
+
+    "telegram": "@antoob",
+
+    "portfolio": "https://www.geeksforgeeks.org/urlfield-django-models/",
+
+    "resume": "http://127.0.0.1:8000/media/candidates/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9/resumes/temp.pdf",
+
+    "photo": "http://127.0.0.1:8000/media/candidates/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9/photos/be4d969e-a26c-4ec6-b7fd-cac8044de988.jpg",
+
+    "employment_type": [
+
+        "PR",
+
+        "CH",
+
+        "ST",
+
+        "PO"
+
+    ],
+
+    "schedule_work": [
+
+        "U",
+
+        "P",
+
+        "G"
+
+    ],
+
+    "work_experiences": "2",
+
+    "education": "VS",
+
+    "interview_status": "PS",
+
+    "pub_date": "2023-08-30"
+
+}
+
+'
+
+POST
+
+## http://127.0.0.1:8000/api/candidates/
+
+'
+
+{   
+
+    "first_name": "Аркадий",
+
+    "last_name": "Резвов",
+
+    "patronymic": "Алексеевич",
+
+    "bday": "1988-01-20",
+
+    "city": "Москва",
+
+    "last_job": "Инвестстрой",
+
+    "cur_position": "Дизайнер",
+
+    "salary_expectations": {
+
+        "min": 80000,
+
+        "max": 90000
+
+    },
+
+    "vacancy": 1,
+
+    "phone_number": "+79818875111",
+
+    "email": "arfdss@mail.ru",
+
+    "telegram": "@arkadi88",
+
+    "portfolio": "https://www.geeksforgeeks.org/urlfield-django-models/",
+
+    "resume": "data:application/pdf;base64,JVBE...MzMAolJUVPRgo=",
+
+    "photo": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEA...OiLiXH7qWsGjX3P/9k=",
+
+    "employment_type": [
+
+        "PO",
+
+        "CH",
+
+        "PR"
+
+    ],
+
+    "schedule_work": [
+
+        "G"
+
+    ],
+
+    "work_experiences": "3",
+
+    "education": "VS",
+
+    "interview_status": "IHD"
+
+}
