@@ -493,3 +493,20 @@ POST
     "interview_status": "IHD"
 
 }
+
+# Смена пароля
+
+PUT
+## http://127.0.0.1:8000/api/change-password/
+
+'
+{
+
+    "old_password":"sdgdgadgadg",
+
+    "new_password_1":"sdgd1234",
+
+    "new_password_2":"sdgd1234"
+
+}
+'
