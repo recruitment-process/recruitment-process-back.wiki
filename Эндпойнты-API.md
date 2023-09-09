@@ -330,17 +330,19 @@ GET
         "cur_position": "Дизайнер",
         "work_experiences": "2",
         "last_job": "Рога и копыта",
-        "interview_status": "PS"
+        "interview_status": "PS",
+        "custom_status": null
     },
     {
-        "first_name": "Аркадий",
-        "last_name": "Резвов",
-        "patronymic": "Алексеевич",
-        "cur_position": "Дизайнер",
+        "first_name": "Альберт",
+        "last_name": "Эйнштейн",
+        "patronymic": null,
+        "cur_position": "Физик",
         "work_experiences": "3",
         "last_job": "Инвестстрой",
-        "interview_status": "IHD"
-    }
+        "interview_status": null,
+        "custom_status": "предварительный созвон"
+    },
 ]
 '
 
@@ -428,7 +430,7 @@ GET
 
 POST
 
-## http://127.0.0.1:8000/api/candidates/
+## http://127.0.0.1:8000/api/candidates/1/
 
 '
 
@@ -490,7 +492,11 @@ POST
 
     "education": "VS",
 
-    "interview_status": "IHD"
+    "interview_status": "IHD",
+
+    "custom_status": null,
+
+    "pub_date": "2023-08-30"
 
 }
 
