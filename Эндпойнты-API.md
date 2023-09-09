@@ -319,7 +319,7 @@ POST /api/resumes/
 # Кандидат
 
 GET
-## http://127.0.0.1:8000/api/candidates/
+## http://127.0.0.1:8000/api/vacancies/<id>/candidates/
 '
 
 [
@@ -348,7 +348,7 @@ GET
 
 GET
 
-## http://127.0.0.1:8000/api/candidates/1/
+## http://127.0.0.1:8000/api/vacancies/<id>/candidates/1/
 
 '
 
@@ -430,7 +430,7 @@ GET
 
 POST
 
-## http://127.0.0.1:8000/api/candidates/1/
+## http://127.0.0.1:8000/api/vacancies/<id>/candidates/
 
 '
 
@@ -457,8 +457,6 @@ POST
         "max": 90000
 
     },
-
-    "vacancy": 1,
 
     "phone_number": "+79818875111",
 
@@ -495,8 +493,6 @@ POST
     "interview_status": "IHD",
 
     "custom_status": null,
-
-    "pub_date": "2023-08-30"
 
 }
 
