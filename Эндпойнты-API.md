@@ -319,36 +319,58 @@ POST /api/resumes/
 # Кандидат
 
 GET
-## http://127.0.0.1:8000/api/vacancies/<id>/candidates/
-'
+## http://127.0.0.1:8000/api/vacancies/id/candidates/
 
+'
 [
+
     {
+
         "first_name": "Андрей",
+
         "last_name": "Попов",
+
         "patronymic": "Иванов",
+
         "cur_position": "Дизайнер",
+
         "work_experiences": "2",
+
         "last_job": "Рога и копыта",
+
         "interview_status": "PS",
+
         "custom_status": null
+
     },
+
     {
+
         "first_name": "Альберт",
+
         "last_name": "Эйнштейн",
+
         "patronymic": null,
+
         "cur_position": "Физик",
+
         "work_experiences": "3",
+
         "last_job": "Инвестстрой",
+
         "interview_status": null,
+
         "custom_status": "предварительный созвон"
+
     },
+
 ]
+
 '
 
 GET
 
-## http://127.0.0.1:8000/api/vacancies/<id>/candidates/1/
+## http://127.0.0.1:8000/api/vacancies/id/candidates/1/
 
 '
 
@@ -430,7 +452,7 @@ GET
 
 POST
 
-## http://127.0.0.1:8000/api/vacancies/<id>/candidates/
+## http://127.0.0.1:8000/api/vacancies/id/candidates/
 
 '
 
